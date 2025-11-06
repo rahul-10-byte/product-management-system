@@ -1,0 +1,32 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 0; color: #222; }
+nav { display: flex; gap: 12px; padding: 12px; background: #f3f4f6; align-items: center; }
+nav a { text-decoration: none; color: #0369a1; }
+.container { padding: 16px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #e5e7eb; padding: 8px; text-align: left; }
+input, select, button { padding: 8px; margin-right: 8px; }
+.spacer { flex: 1 1 auto; }
+
+::ng-deep .error-snackbar {
+  background-color: #dc2626 !important;
+  color: white !important;
+}
+
+/* Fix Material form field label cutoff in dialogs */
+::ng-deep .mat-mdc-dialog-content {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+}
+
+::ng-deep .mat-mdc-form-field {
+  margin-top: 8px;
+}
+
+::ng-deep .mat-mdc-form-field:first-child {
+  margin-top: 0;
+}
+
+
+

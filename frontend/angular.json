@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json.schemastore.org/angular-cli",
+  "version": 1,
+  "defaultProject": "product-management-system-frontend",
+  "projects": {
+    "product-management-system-frontend": {
+      "projectType": "application",
+      "schematics": {
+        "@schematics/angular:component": { "standalone": true },
+        "@schematics/angular:route": { "standalone": true }
+      },
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:browser",
+          "options": {
+            "outputPath": "dist/product-management-system-frontend",
+            "index": "src/index.html",
+            "main": "src/main.ts",
+            "polyfills": [],
+            "tsConfig": "tsconfig.app.json",
+            "assets": ["src/favicon.ico", "src/assets"],
+            "styles": ["src/styles.scss"],
+            "scripts": []
+          }
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "options": { "browserTarget": "product-management-system-frontend:build" }
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": "bcdbbd35-1b69-4079-90ca-315fb2f0ca43"
+  }
+}
+
+
+
